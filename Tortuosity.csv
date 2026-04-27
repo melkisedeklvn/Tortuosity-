@@ -1,0 +1,65 @@
+﻿Reference,Porosity Min,Porosity Max,Empirical Min,Empirical Max,Geometric Min,Geometric Max,Flow Based Min,Flow Based Max,Rock Types,Imaging Methods,Tortuosity Methods,DOI,Year,Title
+Koponen et al. ,40,95,-,-,-,-,1.1,1.7,Synthetic 2D,Synthetic lattice,Lattice-gas,-,1996,Tortuous flow in porous media
+Avila et al. ,50,90,-,-,-,-,1.05,1.325,Synthetic 3D,Synthetic,A*,https://doi.org/10.1038/s41598-022-23641-4,2022,Evaluation of geometric tortuosity for 3D digitally generated porous media considering the pore size distribution and the A* algorithm
+Ghanbarian et al. ,32,95,1,2.75,-,-,-,-,Synthetic,Synthetic lattice,Percolation-based empirical,https://doi.org/10.2136/sssaj2013.05.0182,2013,Percolation theory generates a physically based description of tortuosity in saturated and unsaturated porous media
+Matyka et al. ,45,95,-,-,-,-,1.1,1.6,Synthetic,Synthetic 2D,LBM,https://doi.org/10.1103/PhysRevE.78.026306,2008,Tortuosity–porosity relation in porous media flow
+Dwinanda et al. ,10,30,-,-,1.1,2.95,-,-,Sandstone and synthetic fractured sandstone,Micro-CT,LBM,https://doi.org/10.1063/5.0291596,2025,Quantifying effective fluid transport in fractured sandstone using image-based modeling and lattice Boltzmann simulation
+Panini et al. ,7,37,-,7,1,1.8,-,-,Sandstones carbonates salt synthetic,Micro-CT,Equation-based; A*,https://doi.org/10.1007/s11242-024-02085-w,2024,Estimating geometric tortuosity of saturated rocks from micro-CT images using percolation theory
+Melkisedek et al. ,3,30,1.18,4.93,1,3.19,1,3.68,Carbonates sandstones,Micro-CT,Equation-based; Dijkstra; LBM,https://doi.org/10.3390/app15137467,2025,"A Comparative Study of Three-Dimensional flow Based, geometric, and empirical tortuosity models in carbonate and sandstone reservoirs"
+Sun et al. ,7,19,-,-,1.77,2.79,-,-,Sandstone,Micro-CT,Dijkstra; LBM; FEM,https://doi.org/10.1002/nme.3216,2011,Multiscale method for characterization of porous microstructures and their impact on macroscopic effective permeability
+Cecen et al. ,41,42,-,-,1.04,1.82,-,-,GDL,FIB-SEM,Dijkstra,https://doi.org/10.1149/2.064208jes,2012,"3-D microstructure analysis of fuel cell materials: Spatial distributions of tortuosity, void size and diffusivity"
+Raeli et al. ,14.3,29.97,-,-,1.36,1.62,-,-,Synthetic sandstone Berea,Synthetic; Micro-CT,A*,https://doi.org/10.1016/j.cageo.2024.105578,2024,A parallel programming application of the A* algorithm in digital rock physics
+Jarrar et al. ,30,50,-,-,1.3,3,-,-,Silica sand,Micro-CT,Geometric (PerGeos),https://doi.org/10.1002/saj2.20289,2021,New model for estimating geometric tortuosity of variably saturated porous media using 3D synchrotron microcomputed tomography imaging
+Sobieski et al. ,50,95,-,-,1.05,1.08,-,-,Synthetic,Synthetic,Waterfall algorithm,https://doi.org/10.1007/s40571-021-00430-0,2022,Waterfall Algorithm as a tool of investigation the geometrical features of granular porous media
+Nurcahya et al. ,6,32.5,-,-,-,-,1.12,3.66,Sandstones,Micro-CT,Image processing; LBM,https://doi.org/10.3390/app14247509,2024,The Lattice Boltzmann Method and image processing techniques for effective parameter estimation of digital rock
+Nurcahya et al. ,5,35,-,-,-,-,2.25,3.75,Sandstones,Micro-CT,Image processing; LBM,https://doi.org/10.1063/5.0182300,2025,Enhanced understanding of fluid flow and effective properties in three-dimensional porous rock using lattice-Boltzmann simulation and image-based correlation studies
+Graczyk and Matyka ,37,99,-,-,-,-,1.03,2.74,Synthetic 2D,Synthetic,CNN,https://doi.org/10.1038/s41598-020-78415-x,2020,"Predicting porosity, permeability, and tortuosity of porous media from images by deep learning"
+Akmal et al. ,14.77,26.54,-,-,-,-,1.09,113.09,Sandstones,Micro-CT,CNN architectures,https://doi.org/10.25299/jgeet.2023.8.02-2.13875,2023,Machine learning prediction of tortuosity in digital rock
+Zou et al. ,3,30,-,-,-,-,3.85,4.14,Synthetic,GRF,Random walk; ML models,https://doi.org/10.1016/j.energy.2023.129512,2023,Reservoir tortuosity prediction: Coupling stochastic generation of porous media and machine learning
+Lei et al. ,10.81,40.7,-,-,-,-,1.41,1.73,Mixed rocks,Micro-CT; digital imaging,Fractal-based; LBM,https://doi.org/10.3390/jmse11081614,2023,Estimating permeability of porous media from 2D digital images
+Yan et al. ,1.69,5.85,-,-,-,-,1.19,1.76,Coal,X-CT; 3D reconstruction; RVE,LBM; XGBoost,https://doi.org/10.1016/j.jrmge.2024.11.056,2025,Data-driven predictive model of coal permeability based on microscopic fracture structure characterization
+Rabbani et al. ,—,—,-,-,-,-,1.24,1.26,Multiple sandstones,Micro-CT,Multifractal; LBM,https://doi.org/10.1016/j.advwatres.2020.103787,2020,Deepore: a deep learning workflow for rapid and comprehensive characterization of porous materials
+Wang et al. ,—,—,-,-,-,-,-,-,Shale,CT imaging,Random Forest; UNet++,https://doi.org/10.1016/j.geoen.2023.211726,2023,Machine learning and UNet++ based microfracture evaluation from CT images
+Allen and Sun ,7,95,-,-,-,-,1,2,Synthetic,Synthetic,Stokes-flow; FDM; LBM,https://doi.org/10.1155/2017/4517259,2017,Computing and comparing effective properties for flow and transport in computer-generated porous media
+Kang et al. ,9,49,-,-,-,-,1.64,9.45,Synthetic 3D,QSGS,LBM; PNM; CNN; ANN; Adaboost,https://doi.org/10.1016/j.compgeo.2024.106163,2024,Hybrid LBM and machine learning algorithms for permeability prediction of porous media: a comparative study
+Tian et al. ,10,35,-,-,-,-,1.52,5.89,Shale coal,QSGS,LBM; ANN-GA,https://doi.org/10.1007/s00366-020-01012-z,2021,Permeability prediction of porous media using a combination of computational fluid dynamics and hybrid machine learning methods
+Zhu and Yue ,10,30,-,-,-,-,1.6,3.3,Synthetic natural rock,QSGS; CT reconstruction,FEM,https://doi.org/10.1093/jge/gxae039,2024,Hydraulic tortuosity of porous media: comparison of different modeling methods
+Wu et al. ,3.02,29.79,-,-,-,-,2.35,3.23,Shale limestone,Super-resolution (GAN),PNM,https://doi.org/10.1016/j.fuel.2023.128753,2023,An end-to-end approach to predict physical properties of heterogeneous porous media: coupling deep learning and physics-based features
+Alzahrani et al. ,14.77,26.54,-,-,-,-,1.33,2.12,Multiple sandstones,Micro-CT,GNN; CNN; KNN; LBM,https://doi.org/10.46690/ager.2023.10.05,2023,Pore-GNN: a graph neural network-based framework for predicting flow properties of porous media from micro-CT images
+Alexandra et al. ,5,50,-,-,-,-,1,2.2,Multiple sandstones,Micro-CT,CNN architectures; LBM,https://doi.org/10.1088/1402-4896/ad9d08,2024,Estimating two-dimensional physical parameters of digital rocks using deep learning
+Nabipour et al. ,11.08,11.08,-,-,-,-,2.637,2.637,Carbonate,HR; LR; MR; EDT,LBM; CNN,https://doi.org/10.1016/j.advwatres.2024.104695,2024,A computationally efficient modeling of flow in complex porous media by coupling multiscale digital rock physics and deep learning: improving the tradeoff between resolution and field-of-view
+Khan and Khanal ,10,40,-,-,-,-,0.00751,67,Sandstones,Micro-CT,ML regression; CNN; LBM,https://doi.org/10.1021/acsomega.3c10131,2024,Machine learning assisted prediction of porosity and related properties using digital rock images
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
